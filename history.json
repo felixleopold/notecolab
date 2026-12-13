@@ -1,24 +1,9 @@
 {
   "schemaVersion": 1,
   "intervalMinutes": 10,
-  "updatedAt": "2026-12-13T08:04:12.950629+00:00",
+  "updatedAt": "2026-12-13T08:25:02.612990+00:00",
   "notice": "Successful scheduled checks, not continuous monitoring or an uptime guarantee. Missing checks are unknown.",
   "observations": [
-    {
-      "at": "2026-11-13T08:17:42.037292+00:00",
-      "checks": [
-        {
-          "service": "website",
-          "ok": true,
-          "durationMs": 399
-        },
-        {
-          "service": "api",
-          "ok": true,
-          "durationMs": 302
-        }
-      ]
-    },
     {
       "at": "2026-11-13T08:29:05.927501+00:00",
       "checks": [
@@ -50116,6 +50101,21 @@
           "service": "api",
           "ok": true,
           "durationMs": 524
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T08:25:02.612990+00:00",
+      "checks": [
+        {
+          "service": "website",
+          "ok": true,
+          "durationMs": 487
+        },
+        {
+          "service": "api",
+          "ok": true,
+          "durationMs": 510
         }
       ]
     }
